@@ -1,4 +1,4 @@
 ## Heyoo Everyone Welcome to my git guide
 
-- Yo, Johny here!
-- I'm adding this from `feature-branch`
+- Yo, Tahir & JSM here!
+- Merged contributions from both branches successfully
